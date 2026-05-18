@@ -59,7 +59,7 @@ if (ENABLE_CUDA)
         set(CMAKE_CUDA_ARCHITECTURES native)
     endif()
     set_target_properties(amrexpr PROPERTIES
-                          CUDA_ARCHITECTURES ${CMAKE_CUDA_ARCHITECTURES}
+                          CUDA_ARCHITECTURES "${CMAKE_CUDA_ARCHITECTURES}"
                           CUDA_SEPARABLE_COMPILATION ON)
     target_compile_features(amrexpr PUBLIC cuda_std_17)
     target_compile_options(amrexpr PUBLIC
